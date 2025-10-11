@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>俄罗斯方块</title>
+  <link href="./static/tetris.css" rel="stylesheet" />
+</head>
+<body>
+  <div class="tetris-app">
+    <div class="left-panel">
+      <h1 class="title">俄罗斯方块</h1>
+      <div class="hud">
+        <div class="stat"><span>得分</span><strong id="score">0</strong></div>
+        <div class="stat"><span>等级</span><strong id="level">1</strong></div>
+        <div class="stat"><span>消行</span><strong id="lines">0</strong></div>
+        <div class="stat status" id="status">游戏中</div>
+      </div>
+      <div class="controls">
+        <button id="btn-pause" type="button">暂停/继续 (P)</button>
+        <button id="btn-restart" type="button">重新开始 (R)</button>
+      </div>
+      <div class="help">
+        <p><strong>操作</strong></p>
+        <ul>
+          <li>←/→: 移动</li>
+          <li>↓: 软降</li>
+          <li>Z: 逆时针旋转</li>
+          <li>X 或 ↑: 顺时针旋转</li>
+          <li>空格: 硬降</li>
+          <li>C: 暂存/交换</li>
+          <li>P: 暂停/继续</li>
+          <li>R: 重新开始</li>
+        </ul>
+      </div>
+    </div>
+    <div class="center-panel">
+      <canvas id="playfield" width="300" height="600"></canvas>
+    </div>
+    <div class="right-panel">
+      <div class="panel">
+        <h3>暂存</h3>
+        <canvas id="hold" width="120" height="120"></canvas>
+      </div>
+      <div class="panel">
+        <h3>下一个</h3>
+        <canvas id="next" width="120" height="360"></canvas>
+      </div>
+    </div>
+  </div>
+  <script src="./static/tetris.js"></script>
+</body>
+</html>
