@@ -1,0 +1,23 @@
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', Arial, sans-serif; background: #0f1226; color: #e8e8f0; }
+
+.tetris-app { display: grid; grid-template-columns: 260px 320px 180px; gap: 16px; align-items: start; justify-content: center; padding: 24px; }
+.title { margin: 0 0 8px; font-size: 24px; letter-spacing: 2px; }
+.hud { display: grid; gap: 8px; margin-bottom: 12px; }
+.stat { display: flex; justify-content: space-between; background: #171a35; padding: 8px 12px; border-radius: 8px; }
+.stat span { opacity: 0.8; }
+.stat strong { font-variant-numeric: tabular-nums; }
+.stat.status { text-align: center; justify-content: center; }
+.controls { display: flex; gap: 8px; margin: 8px 0 16px; }
+.controls button { padding: 8px 12px; border-radius: 8px; border: 1px solid #2d325a; background: #1b1f3a; color: #e8e8f0; cursor: pointer; }
+.controls button:hover { background: #242a50; }
+.help { font-size: 13px; opacity: 0.9; }
+.help ul { margin: 6px 0 0 18px; }
+.center-panel { display: flex; align-items: center; justify-content: center; }
+.right-panel .panel { background: #121530; padding: 8px 12px 12px; border-radius: 8px; margin-bottom: 12px; }
+.right-panel h3 { margin: 6px 0 8px; font-weight: 600; font-size: 14px; }
+
+canvas { background: #0b0e22; border-radius: 8px; box-shadow: inset 0 0 0 1px #22264a; }
+
+/* Board grid overlay */
+.grid-line { stroke: rgba(255,255,255,.06); }

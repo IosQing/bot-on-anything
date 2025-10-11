@@ -110,6 +110,13 @@ def login():
     return response
 
 
+@http_app.route("/tetris", methods=['GET'])
+def tetris():
+    if (auth.identify(request) == False):
+        return login()
+    return render_template('tetris.html')
+
+
 class HttpChannel(Channel):
     def startup(self):
         http_app.run(host='0.0.0.0', port=channel_conf(const.HTTP).get('port'))
